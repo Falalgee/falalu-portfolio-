@@ -1,707 +1,556 @@
-<!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
-<head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<title>Services | Falalu Ladan</title>
-<meta name="description" content="Explore the website design and development services offered by Falalu Ladan. Specializing in high-performance business websites, landing pages, and web applications." />
-<meta name="author" content="Falalu Ladan" />
-<meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme: light)" />
-<meta name="theme-color" content="#09090b" media="(prefers-color-scheme: dark)" />
-
-<!-- Open Graph -->
-<meta property="og:type" content="website" />
-<meta property="og:title" content="Services | Falalu Ladan" />
-<meta property="og:description" content="High-craft digital experiences, bespoke web architectures and precision interfaces." />
-<meta property="og:url" content="https://falalu.design/services.html" />
-<meta property="og:image" content="https://res.cloudinary.com/dvpt87rho/image/upload/v1794341351/1794341226226_fd53cl.jpg" />
-<meta property="og:site_name" content="FALALU" />
-<meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Services | Falalu Ladan" />
-<meta name="twitter:description" content="High-craft digital experiences, bespoke web architectures and precision interfaces." />
-<meta name="twitter:image" content="https://res.cloudinary.com/dvpt87rho/image/upload/v1794341351/1794341226226_fd53cl.jpg" />
-
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23000'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' font-family='Georgia,serif' font-size='16' fill='%23fff'%3EF%3C/text%3E%3C/svg%3E" />
-
-<!-- Fonts -->
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,400&family=Geist:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
-
-<!-- Prevent Theme Flash & Force Scroll to Top -->
-<script>
-(function () {
-  try {
-    var stored = localStorage.getItem('falalu-theme');
-    var sysDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-    document.documentElement.classList.toggle('dark', stored ? stored === 'dark' : sysDark);
-    
-    if ('scrollRestoration' in history) {
-      history.scrollRestoration = 'manual';
-    }
-    window.addEventListener('load', function() { window.scrollTo(0, 0); });
-  } catch (_) {}
-})();
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="utf-8">
+  <meta name="description" content="Web design and development services by Falalu Ladan. Specializing in business websites, landing pages, and web applications.">
+  <script>try{var t=localStorage.getItem("theme");if(t==="dark"||(!t&&matchMedia("(prefers-color-scheme: dark)").matches))document.documentElement.classList.add("dark")}catch(e){}</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="shell-type" content="web_standard">
+  <title>Services — FALALU.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://res.cloudinary.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'status-available': '#15803D',
+        'light-primary': '#000000', 'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1B1B1F', 'light-on-primary-container': '#848388',
+        'light-secondary': '#AB3600', 'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FD703C', 'light-on-secondary-container': '#611B00',
+        'light-background': '#FBF9F6', 'light-on-background': '#1B1C1A',
+        'light-surface': '#FBF9F6', 'light-surface-dim': '#DBDAD7', 'light-surface-bright': '#FBF9F6',
+        'light-surface-container-lowest': '#FFFFFF', 'light-surface-container-low': '#F5F3F0',
+        'light-surface-container': '#EFEEEB', 'light-surface-container-high': '#EAE8E5',
+        'light-surface-container-highest': '#E4E2DF',
+        'light-on-surface': '#1B1C1A', 'light-on-surface-variant': '#47464B',
+        'light-outline': '#78767B', 'light-outline-variant': '#C8C5CB',
+        'dark-primary': '#E4E2DF', 'dark-on-primary': '#1B1C1A',
+        'dark-primary-container': '#292A28', 'dark-on-primary-container': '#C8C5CB',
+        'dark-secondary': '#FFB59C', 'dark-on-secondary': '#5C1900',
+        'dark-secondary-container': '#AB3600', 'dark-on-secondary-container': '#FFCEBE',
+        'dark-background': '#131412', 'dark-on-background': '#E4E2DF',
+        'dark-surface': '#131412', 'dark-surface-dim': '#131412', 'dark-surface-bright': '#393938',
+        'dark-surface-container-lowest': '#0E0E0D', 'dark-surface-container-low': '#1B1C1A',
+        'dark-surface-container': '#1F201E', 'dark-surface-container-high': '#292A28',
+        'dark-surface-container-highest': '#343533',
+        'dark-on-surface': '#E4E2DF', 'dark-on-surface-variant': '#C8C5CB',
+        'dark-outline': '#919095', 'dark-outline-variant': '#47464B',
+      },
+      borderRadius: {
+        'sm': '4px', 'DEFAULT': '6px', 'md': '8px', 'lg': '12px', 'xl': '16px', 'full': '9999px',
+      },
+      spacing: {
+        'space-xs': '4px', 'space-sm': '8px', 'space-md': '16px', 'space-lg': '24px',
+        'space-xl': '40px', 'space-2xl': '64px',
+        'gutter': '24px', 'gutter-desktop': '32px',
+        'margin': '20px', 'margin-desktop': '40px',
+      },
+      fontFamily: {
+        'display': ['"Newsreader"', 'serif'],
+        'headline': ['"Geist"', 'sans-serif'],
+        'body': ['"Geist"', 'sans-serif'],
+        'label': ['"Geist"', 'sans-serif'],
+        'code': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-hero': ['60px', { lineHeight: '64px', letterSpacing: '-1.8px', fontWeight: '400' }],
+        'display-hero-mobile': ['36px', { lineHeight: '42px', letterSpacing: '-0.9px', fontWeight: '400' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.8px', fontWeight: '400' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '400' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-sm': ['16px', { lineHeight: '24px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'body-lg': ['19px', { lineHeight: '30px', letterSpacing: '-0.1px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '-0.05px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-caps': ['11px', { lineHeight: '16px', letterSpacing: '1px', fontWeight: '500' }],
+        'code-inline': ['12px', { lineHeight: '18px', letterSpacing: '-0.05px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'card-hover': '180ms',
+        'surface-enter': '240ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'card-hover': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.16, 1, 0.3, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 </script>
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+      font-variation-settings: 'wght' 400, 'FILL' 0;
+    }
+    html, body { margin: 0; padding: 0; }
+    html { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; text-rendering: optimizeLegibility; }
+    body { font-feature-settings: "kern" 1, "liga" 1, "calt" 1; background-color: #FBF9F6; }
+    .dark body { background-color: #131412; }
+    .tabular { font-variant-numeric: tabular-nums; }
 
-<style>
-/* ==========================================================
-   1. DESIGN TOKENS & SYSTEM
-   ========================================================== */
-:root {
-  --font-sans: 'Geist', system-ui, -apple-system, 'Segoe UI', sans-serif;
-  --font-display: 'Newsreader', Georgia, 'Times New Roman', serif;
-  --font-mono: 'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+    /* LIQUID GLASS SYSTEM */
+    .liquid-glass {
+      background: rgba(251, 249, 246, 0.65);
+      backdrop-filter: blur(24px) saturate(180%);
+      -webkit-backdrop-filter: blur(24px) saturate(180%);
+      border: 1px solid rgba(255, 255, 255, 0.6);
+      box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.8), 0 8px 32px -8px rgba(0, 0, 0, 0.05);
+    }
+    .dark .liquid-glass {
+      background: rgba(19, 20, 18, 0.65);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.1), 0 8px 32px -8px rgba(0, 0, 0, 0.4);
+    }
 
-  /* Light Theme */
-  --surface: 253 252 251;
-  --surface-container-lowest: 255 255 255;
-  --surface-container-low: 247 246 243;
-  --surface-container: 241 240 237;
-  --surface-container-high: 235 234 231;
-  --surface-container-highest: 225 224 221;
-  
-  --on-surface: 18 18 18;
-  --on-surface-variant: 82 82 84;
-  --outline: 122 122 126;
-  --outline-variant: 208 206 200;
-  
-  --primary: 8 8 10;
-  --on-primary: 255 255 255;
-  --primary-container: 27 27 30;
-  
-  --secondary: 168 52 0;
-  --secondary-container: 234 90 30;
-  --on-secondary: 255 255 255;
-  
-  --success: 5 150 105;
-  --success-deep: 4 120 87;
+    .glass-header {
+      background: rgba(251, 249, 246, 0.85);
+      backdrop-filter: blur(32px) saturate(200%);
+      -webkit-backdrop-filter: blur(32px) saturate(200%);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.5);
+    }
+    .dark .glass-header {
+      background: rgba(19, 20, 18, 0.85);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
 
-  --radius-sm: 2px;
-  --radius-md: 4px;
-  --radius-lg: 6px;
-  --radius-xl: 8px;
+    .glass-card {
+      background: rgba(255, 255, 255, 0.4);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 255, 255, 0.5);
+      box-shadow: 0 4px 24px -4px rgba(0, 0, 0, 0.02);
+    }
+    .dark .glass-card {
+      background: rgba(31, 32, 30, 0.4);
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      box-shadow: 0 4px 24px -4px rgba(0, 0, 0, 0.2);
+    }
 
-  --shadow-xs: 0 1px 2px 0 rgb(0 0 0 / 0.03);
-  --shadow-sm: 0 1px 3px 0 rgb(0 0 0 / 0.06), 0 1px 2px -1px rgb(0 0 0 / 0.06);
-  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.05), 0 2px 4px -2px rgb(0 0 0 / 0.05);
-  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.05), 0 4px 6px -4px rgb(0 0 0 / 0.02);
+    /* Logo Blend Mode */
+    .blend-logo { mix-blend-mode: multiply; }
+    .dark .blend-logo { mix-blend-mode: screen; filter: invert(1) hue-rotate(180deg); }
 
-  --container: 1200px;
-  --pad: 1.5rem;
-  --section-y: 5rem;
+    :is(a, button, [tabindex]):focus-visible {
+      outline: 2px solid #1B1C1A; outline-offset: 2px; border-radius: 6px;
+    }
+    .dark :is(a, button, [tabindex]):focus-visible { outline-color: #E4E2DF; }
 
-  color-scheme: light;
-}
+    /* ANIMATIONS */
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(24px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes ambientFloat {
+      0% { transform: translate(0, 0) scale(1); }
+      33% { transform: translate(30px, -50px) scale(1.1); }
+      66% { transform: translate(-20px, 20px) scale(0.9); }
+      100% { transform: translate(0, 0) scale(1); }
+    }
+    .animate-fade-up { animation: fadeUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards; opacity: 0; }
+    .reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1); }
+    .reveal.is-visible { opacity: 1; transform: translateY(0); }
+    .delay-100 { animation-delay: 100ms; transition-delay: 100ms; }
+    .delay-200 { animation-delay: 200ms; transition-delay: 200ms; }
+    .delay-300 { animation-delay: 300ms; transition-delay: 300ms; }
 
-html.dark {
-  /* Dark Theme */
-  --surface: 9 9 11;
-  --surface-container-lowest: 6 6 8;
-  --surface-container-low: 18 19 21;
-  --surface-container: 24 25 28;
-  --surface-container-high: 31 32 35;
-  --surface-container-highest: 39 39 42;
-  
-  --on-surface: 240 240 242;
-  --on-surface-variant: 160 161 166;
-  --outline: 100 101 106;
-  --outline-variant: 50 51 56;
-  
-  --primary: 250 250 250;
-  --on-primary: 9 9 11;
-  --primary-container: 40 41 45;
-  
-  --secondary: 255 130 84;
-  --secondary-container: 234 90 30;
-  --on-secondary: 28 12 4;
-  
-  --success: 52 211 153;
-  --success-deep: 16 185 129;
+    @keyframes slideDown {
+      from { opacity: 0; transform: translateY(-4px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    #mobileMenu:not(.hidden) { animation: slideDown 180ms cubic-bezier(0.16, 1, 0.3, 1); }
 
-  --shadow-xs: 0 1px 2px rgb(0 0 0 / 0.5);
-  --shadow-sm: 0 1px 3px 0 rgb(0 0 0 / 0.4), 0 1px 2px -1px rgb(0 0 0 / 0.4);
-  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.4), 0 2px 4px -2px rgb(0 0 0 / 0.4);
-  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.5), 0 4px 6px -4px rgb(0 0 0 / 0.3);
-
-  color-scheme: dark;
-}
-
-@media (min-width: 768px) {
-  :root { --pad: 2rem; --section-y: 6rem; }
-}
-@media (min-width: 1024px) {
-  :root { --section-y: 7rem; }
-}
-
-/* ==========================================================
-   2. BASE & RESET
-   ========================================================== */
-*, *::before, *::after { box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; }
-@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
-body {
-  margin: 0; background: rgb(var(--surface)); color: rgb(var(--on-surface));
-  font-family: var(--font-sans); font-size: 0.9375rem; line-height: 1.6;
-  -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; text-rendering: optimizeLegibility;
-  transition: background-color 300ms ease, color 300ms ease; overflow-wrap: break-word;
-}
-img, svg { display: block; max-width: 100%; }
-button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; padding: 0; }
-a { color: inherit; text-decoration: none; }
-::selection { background: rgb(var(--secondary-container) / 0.2); color: rgb(var(--on-surface)); }
-
-:focus-visible { outline: 2px solid rgb(var(--secondary)); outline-offset: 2px; border-radius: var(--radius-sm); }
-
-/* ==========================================================
-   3. TYPOGRAPHY
-   ========================================================== */
-.display-hero { font-family: var(--font-display); font-weight: 400; font-size: clamp(2.5rem, 8vw, 4.5rem); line-height: 1.05; letter-spacing: -0.03em; text-wrap: balance; }
-.headline-lg { font-family: var(--font-display); font-weight: 400; font-size: clamp(2rem, 5vw, 2.5rem); line-height: 1.15; letter-spacing: -0.02em; text-wrap: balance; }
-.headline-md { font-family: var(--font-sans); font-weight: 600; font-size: 1.25rem; line-height: 1.3; letter-spacing: -0.015em; text-wrap: balance; }
-.body-lg { font-family: var(--font-display); font-weight: 400; font-size: 1.125rem; line-height: 1.6; letter-spacing: -0.01em; text-wrap: pretty; }
-.body-md { font-size: 0.9375rem; line-height: 1.6; text-wrap: pretty; }
-.body-sm { font-size: 0.8125rem; line-height: 1.5; text-wrap: pretty; }
-.code-inline { font-family: var(--font-mono); font-size: 0.75rem; line-height: 1.4; letter-spacing: 0; font-weight: 500; }
-.italic { font-style: italic; }
-
-@media (min-width: 768px) { .body-lg { font-size: 1.25rem; } }
-
-/* ==========================================================
-   4. LAYOUT & GRID
-   ========================================================== */
-.shell { width: 100%; max-width: var(--container); margin: 0 auto; padding-inline: var(--pad); }
-.section { padding-block: var(--section-y); }
-.hairline-t { border-top: 1px solid rgb(var(--outline-variant) / 0.3); }
-.hairline-b { border-bottom: 1px solid rgb(var(--outline-variant) / 0.3); }
-
-/* ==========================================================
-   5. HEADER & NAVIGATION
-   ========================================================== */
-.site-header { 
-  position: fixed; inset: 0 0 auto 0; z-index: 50; 
-  background: rgb(var(--surface) / 0.65);
-  backdrop-filter: saturate(180%) blur(24px);
-  -webkit-backdrop-filter: saturate(180%) blur(24px); 
-  border-bottom: 1px solid rgb(var(--outline-variant) / 0.3); 
-  box-shadow: inset 0 1px 0 0 rgb(255 255 255 / 0.05);
-  transition: background-color 300ms ease; 
-}
-html.dark .site-header { box-shadow: inset 0 1px 0 0 rgb(255 255 255 / 0.03); }
-.site-header__inner { height: 4rem; display: flex; align-items: center; justify-content: space-between; gap: 2rem; }
-.brand { font-family: var(--font-sans); font-weight: 700; font-size: 1.25rem; letter-spacing: -0.04em; transition: opacity 150ms; }
-.brand:hover { opacity: 0.7; }
-
-.primary-nav { display: none; align-items: center; gap: 0.25rem; }
-@media (min-width: 768px) { .primary-nav { display: flex; } }
-.primary-nav a { 
-  position: relative; padding: 0.5rem 0.75rem; font-size: 0.875rem; font-weight: 500;
-  color: rgb(var(--on-surface-variant)); border-radius: var(--radius-md); 
-  transition: color 150ms ease, background-color 150ms ease, transform 150ms ease; 
-}
-.primary-nav a:hover { color: rgb(var(--on-surface)); background: rgb(var(--surface-container) / 0.5); transform: translateY(-1px); }
-.primary-nav a[aria-current="page"] { color: rgb(var(--primary)); font-weight: 600; }
-
-.header-actions { display: flex; align-items: center; gap: 0.5rem; }
-.icon-btn { 
-  display: inline-flex; align-items: center; justify-content: center; 
-  width: 2.25rem; height: 2.25rem; border-radius: var(--radius-md); 
-  color: rgb(var(--on-surface-variant)); transition: background-color 150ms ease, color 150ms ease, transform 150ms ease; 
-}
-.icon-btn:hover { background: rgb(var(--surface-container) / 0.8); color: rgb(var(--on-surface)); transform: scale(1.05); }
-.icon-btn .material-symbols-outlined { font-size: 1.25rem; }
-.mobile-menu-btn { display: inline-flex; }
-@media (min-width: 768px) { .mobile-menu-btn { display: none; } }
-
-/* ==========================================================
-   6. BUTTONS
-   ========================================================== */
-.btn { 
-  display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; 
-  min-height: 2.25rem; padding: 0 0.875rem; 
-  border-radius: var(--radius-md); font-family: var(--font-sans); font-size: 0.8125rem; font-weight: 500; 
-  letter-spacing: -0.005em; white-space: nowrap; 
-  transition: background-color 150ms ease, color 150ms ease, border-color 150ms ease, box-shadow 150ms ease, transform 150ms ease; 
-}
-.btn:active { transform: translateY(1px); }
-.btn-primary { background: rgb(var(--primary)); color: rgb(var(--on-primary)); box-shadow: var(--shadow-sm); border: 1px solid transparent; }
-.btn-primary:hover { background: rgb(var(--primary-container)); transform: translateY(-2px); box-shadow: 0 4px 12px rgb(0 0 0 / 0.15); }
-.btn-ghost { background: transparent; color: rgb(var(--on-surface)); border: 1px solid rgb(var(--outline-variant) / 0.6); }
-.btn-ghost:hover { background: rgb(var(--surface-container)); border-color: rgb(var(--outline) / 0.8); transform: translateY(-2px); }
-.btn .material-symbols-outlined { font-size: 1rem; transition: transform 150ms ease; }
-.btn:hover .material-symbols-outlined[data-icon="arrow"] { transform: translateX(3px); }
-.btn-lg { min-height: 2.75rem; padding: 0 1.25rem; font-size: 0.875rem; }
-.btn-cta { display: none; }
-@media (min-width: 640px) { .btn-cta { display: inline-flex; } }
-
-/* ==========================================================
-   7. MOBILE DRAWER
-   ========================================================== */
-.drawer-overlay { 
-  position: fixed; inset: 0; z-index: 60; 
-  background: rgb(0 0 0 / 0.4); 
-  backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px);
-  opacity: 0; pointer-events: none; transition: opacity 300ms ease; 
-}
-.drawer-overlay.is-open { opacity: 1; pointer-events: auto; }
-.drawer { 
-  position: fixed; top: 0; right: 0; bottom: 0; z-index: 61; width: 85vw; max-width: 20rem; 
-  background: rgb(var(--surface) / 0.95); 
-  backdrop-filter: saturate(180%) blur(20px); -webkit-backdrop-filter: saturate(180%) blur(20px);
-  border-left: 1px solid rgb(var(--outline-variant) / 0.4); 
-  transform: translateX(100%); transition: transform 350ms cubic-bezier(0.16, 1, 0.3, 1); 
-  display: flex; flex-direction: column; padding: 1.25rem; 
-}
-.drawer.is-open { transform: translateX(0); }
-.drawer__head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem; }
-.drawer__nav { display: flex; flex-direction: column; gap: 0.25rem; }
-.drawer__nav a { 
-  display: block; padding: 0.75rem 0.875rem; font-size: 1rem; font-weight: 500;
-  color: rgb(var(--on-surface-variant)); border-radius: var(--radius-md); 
-  transition: background-color 150ms ease, color 150ms ease; 
-}
-.drawer__nav a:hover, .drawer__nav a[aria-current="page"] { background: rgb(var(--surface-container)); color: rgb(var(--on-surface)); }
-.drawer__footer { margin-top: auto; padding-top: 1.5rem; border-top: 1px solid rgb(var(--outline-variant) / 0.3); }
-.drawer__footer .btn { width: 100%; }
-
-/* ==========================================================
-   8. SPECIFIC PAGE STYLES
-   ========================================================== */
-.services-hero { padding-block: 4rem 3rem; }
-@media (min-width: 768px) { .services-hero { padding-block: 7rem 5rem; } }
-
-.services-intro { max-width: 48rem; }
-.services-intro h1 { margin-bottom: 1.5rem; color: rgb(var(--primary)); }
-.services-intro p { color: rgb(var(--on-surface-variant)); }
-
-/* Service Cards */
-.service-list { display: flex; flex-direction: column; gap: 2rem; margin-top: 3rem; }
-.service-item { 
-  display: flex; flex-direction: column; gap: 1.5rem; 
-  padding: 2rem; background: rgb(var(--surface-container-lowest));
-  border: 1px solid rgb(var(--outline-variant) / 0.4); border-radius: var(--radius-lg);
-  transition: border-color 300ms ease, transform 300ms ease;
-}
-@media (min-width: 768px) { .service-item { flex-direction: row; gap: 3rem; align-items: flex-start; padding: 3rem; } }
-.service-item:hover { border-color: rgb(var(--outline) / 0.6); transform: translateY(-2px); }
-
-.service-item__meta { flex: 1; display: flex; flex-direction: column; gap: 1rem; }
-.service-item__index { font-family: var(--font-mono); font-size: 0.875rem; color: rgb(var(--secondary)); font-weight: 500; }
-.service-item__title { font-family: var(--font-display); font-size: 2rem; color: rgb(var(--primary)); margin: 0; }
-.service-item__desc { margin: 0; color: rgb(var(--on-surface-variant)); font-size: 1.0625rem; line-height: 1.6; }
-
-.service-item__features { flex: 1; display: flex; flex-direction: column; gap: 0.75rem; }
-.service-feature { display: flex; align-items: flex-start; gap: 0.75rem; }
-.service-feature .material-symbols-outlined { color: rgb(var(--secondary)); font-size: 1.25rem; margin-top: 0.125rem; }
-.service-feature p { margin: 0; font-size: 0.9375rem; color: rgb(var(--on-surface)); }
-
-/* Process Section */
-.process-grid { display: grid; grid-template-columns: 1fr; gap: 1.25rem; margin-top: 3rem; }
-@media (min-width: 768px) { .process-grid { grid-template-columns: repeat(4, 1fr); gap: 1.5rem; } }
-.process-card { padding: 1.5rem; background: rgb(var(--surface-container-lowest)); border: 1px solid rgb(var(--outline-variant) / 0.4); border-radius: var(--radius-md); }
-.process-card__num { font-family: var(--font-mono); font-size: 0.75rem; color: rgb(var(--secondary)); margin-bottom: 1rem; display: block; }
-.process-card h3 { margin: 0 0 0.5rem 0; font-family: var(--font-sans); font-size: 1.125rem; color: rgb(var(--primary)); }
-.process-card p { margin: 0; font-size: 0.875rem; color: rgb(var(--on-surface-variant)); line-height: 1.6; }
-
-/* CTA Section */
-.cta-section { background: rgb(var(--surface-container-low)); border-top: 1px solid rgb(var(--outline-variant) / 0.4); padding-block: var(--section-y); }
-.cta-inner { display: flex; flex-direction: column; gap: 2rem; align-items: flex-start; }
-@media (min-width: 768px) { .cta-inner { flex-direction: row; align-items: center; justify-content: space-between; } }
-.cta-inner h2 { margin: 0; color: rgb(var(--primary)); }
-.cta-inner p { margin: 0.5rem 0 0 0; color: rgb(var(--on-surface-variant)); max-width: 30rem; }
-
-/* ==========================================================
-   9. SECTION HEADERS
-   ========================================================== */
-.eyebrow { 
-  display: inline-flex; align-items: center; gap: 0.5rem; 
-  font-family: var(--font-sans); font-size: 0.6875rem; font-weight: 600; 
-  letter-spacing: 0.05em; text-transform: uppercase; color: rgb(var(--secondary)); margin-bottom: 0.5rem;
-}
-.eyebrow::before { content: ''; display: inline-block; width: 1rem; height: 1px; background: rgb(var(--secondary)); opacity: 0.8; }
-
-/* ==========================================================
-   10. FOOTER
-   ========================================================== */
-.site-footer { background: rgb(var(--surface-container-low)); border-top: 1px solid rgb(var(--outline-variant) / 0.4); margin-top: 4rem; }
-.footer-inner { padding-block: 3rem 1.5rem; }
-.footer-grid { display: grid; grid-template-columns: 1fr; gap: 2.5rem; margin-bottom: 3rem; }
-@media (min-width: 768px) { .footer-grid { grid-template-columns: 5fr 3fr 4fr; } }
-.footer-brand { display: flex; flex-direction: column; gap: 1rem; }
-.footer-brand p { margin: 0.5rem 0 0 0; color: rgb(var(--on-surface-variant)); max-width: 20rem; }
-.footer-col h4 { margin: 0 0 1rem 0; font-size: 0.6875rem; font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase; color: rgb(var(--on-surface-variant) / 0.8); }
-.footer-col ul { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 0.5rem; }
-.footer-col a { font-size: 0.8125rem; color: rgb(var(--on-surface-variant)); transition: color 150ms ease; display: inline-flex; align-items: center; gap: 0.25rem; }
-.footer-col a:hover { color: rgb(var(--on-surface)); }
-.footer-col a .material-symbols-outlined { font-size: 0.8125rem; opacity: 0; transform: translate(-2px, 2px); transition: opacity 150ms ease, transform 150ms ease; }
-.footer-col a:hover .material-symbols-outlined { opacity: 1; transform: translate(0, 0); }
-.footer-bottom { 
-  display: flex; flex-direction: column; align-items: center; justify-content: space-between; gap: 1rem; 
-  padding-top: 1.5rem; border-top: 1px solid rgb(var(--outline-variant) / 0.3); 
-  font-family: var(--font-mono); font-size: 0.6875rem; color: rgb(var(--on-surface-variant)); text-align: center; 
-}
-@media (min-width: 640px) { .footer-bottom { flex-direction: row; text-align: left; } }
-.back-to-top { display: inline-flex; align-items: center; gap: 0.375rem; transition: color 150ms ease; }
-.back-to-top:hover { color: rgb(var(--on-surface)); }
-.back-to-top .material-symbols-outlined { font-size: 1rem; transition: transform 150ms ease; }
-.back-to-top:hover .material-symbols-outlined { transform: translateY(-2px); }
-
-/* ==========================================================
-   11. REVEAL ANIMATIONS
-   ========================================================== */
-@media (prefers-reduced-motion: no-preference) {
-  .reveal { opacity: 0; transform: translateY(24px); transition: opacity 800ms cubic-bezier(0.16, 1, 0.3, 1), transform 800ms cubic-bezier(0.16, 1, 0.3, 1); }
-  .reveal.is-revealed { opacity: 1; transform: translateY(0); }
-}
-@media (prefers-reduced-motion: reduce) { .reveal { opacity: 1; transform: none; } }
-.reveal-stagger > .reveal:nth-child(1) { transition-delay: 0ms; }
-.reveal-stagger > .reveal:nth-child(2) { transition-delay: 100ms; }
-.reveal-stagger > .reveal:nth-child(3) { transition-delay: 200ms; }
-.reveal-stagger > .reveal:nth-child(4) { transition-delay: 300ms; }
-
-.skip-link { position: absolute; top: -100px; left: 1rem; padding: 0.5rem 1rem; background: rgb(var(--primary)); color: rgb(var(--on-primary)); border-radius: var(--radius-md); font-size: 0.8125rem; font-weight: 500; z-index: 100; transition: top 150ms ease; }
-.skip-link:focus { top: 0.5rem; }
-</style>
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+      .reveal { opacity: 1; transform: none; }
+    }
+  </style>
 </head>
-<body>
+<body class="min-h-screen font-body text-body-md text-light-on-surface dark:text-dark-on-surface antialiased selection:bg-light-secondary-container/25 selection:text-light-on-surface dark:selection:bg-dark-secondary-container/40 dark:selection:text-dark-on-surface overflow-x-hidden">
 
-<a href="#main" class="skip-link">Skip to main content</a>
+  <!-- Ambient Background -->
+  <div class="fixed inset-0 pointer-events-none z-[-1] overflow-hidden opacity-60 dark:opacity-40">
+    <div class="absolute top-[-10%] left-[-10%] w-[50vw] h-[50vw] rounded-full bg-light-secondary/10 dark:bg-dark-secondary/10 blur-[100px]" style="animation: ambientFloat 25s infinite alternate ease-in-out;"></div>
+    <div class="absolute bottom-[-20%] right-[-10%] w-[60vw] h-[60vw] rounded-full bg-light-primary/5 dark:bg-dark-primary/5 blur-[120px]" style="animation: ambientFloat 30s infinite alternate-reverse ease-in-out;"></div>
+  </div>
 
-<header class="site-header">
-  <div class="shell site-header__inner">
-    <div style="display:flex;align-items:center;gap:1.25rem;">
-      <a href="index.html" class="brand" aria-label="FALALU — Home">FALALU.</a>
+  <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[100] focus:px-4 focus:py-2 focus:bg-light-primary dark:focus:bg-dark-primary focus:text-light-on-primary dark:focus:text-dark-on-primary focus:rounded-md focus:text-body-sm focus:font-medium">
+    Skip to content
+  </a>
+
+  <!-- HEADER -->
+  <header class="sticky top-0 left-0 right-0 w-full z-50 glass-header transition-all duration-300">
+    <div class="h-14 max-w-6xl mx-auto px-margin md:px-margin-desktop flex items-center justify-between gap-space-md">
+      <a href="index.html" class="flex items-center gap-2 group">
+        <img src="https://res.cloudinary.com/dvpt87rho/image/upload/v1795853184/Screenshot_20261128_090514_Samsung_Notes_kdd3ei.jpg" alt="FALALU Logo" class="h-5 md:h-6 w-auto object-contain blend-logo transition-transform duration-300 group-hover:scale-105">
+      </a>
+
+      <nav aria-label="Primary" class="hidden lg:flex items-center gap-space-lg">
+        <a href="index.html" class="relative py-2 font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change after:absolute after:bottom-0 after:left-0 after:right-0 after:h-px after:bg-current after:opacity-0 hover:after:opacity-100 after:transition-opacity after:duration-state-change">Home</a>
+        <a href="about.html" class="relative py-2 font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change after:absolute after:bottom-0 after:left-0 after:right-0 after:h-px after:bg-current after:opacity-0 hover:after:opacity-100 after:transition-opacity after:duration-state-change">About</a>
+        <a href="services.html" aria-current="page" class="relative py-2 font-body text-body-sm text-light-on-surface dark:text-dark-on-surface transition-colors duration-state-change after:absolute after:bottom-0 after:left-0 after:right-0 after:h-px after:bg-current after:opacity-100">Services</a>
+        <a href="work.html" class="relative py-2 font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change after:absolute after:bottom-0 after:left-0 after:right-0 after:h-px after:bg-current after:opacity-0 hover:after:opacity-100 after:transition-opacity after:duration-state-change">Work</a>
+        <a href="process.html" class="relative py-2 font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change after:absolute after:bottom-0 after:left-0 after:right-0 after:h-px after:bg-current after:opacity-0 hover:after:opacity-100 after:transition-opacity after:duration-state-change">Process</a>
+        <a href="contact.html" class="relative py-2 font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change after:absolute after:bottom-0 after:left-0 after:right-0 after:h-px after:bg-current after:opacity-0 hover:after:opacity-100 after:transition-opacity after:duration-state-change">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-space-sm">
+        <button data-theme-toggle type="button" aria-label="Toggle theme" class="inline-flex items-center justify-center w-8 h-8 rounded-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface hover:bg-light-surface-container/50 dark:hover:bg-dark-surface-container/50 transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[16px] block dark:hidden">dark_mode</span>
+          <span class="material-symbols-outlined text-[16px] hidden dark:block">light_mode</span>
+        </button>
+        <a href="contact.html" class="hidden sm:inline-flex items-center justify-center h-9 px-3.5 bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary rounded-md font-body text-body-sm font-medium transition-opacity duration-state-change hover:opacity-90 shadow-sm">
+          Let&#39;s talk
+        </a>
+        <img src="https://res.cloudinary.com/dvpt87rho/image/upload/v1795770507/20260306_171356_ih7mxo.jpg" alt="Falalu Ladan" class="hidden sm:block w-7 h-7 rounded-full object-cover ring-1 ring-light-outline-variant/60 dark:ring-dark-outline-variant/60">
+        <button type="button" id="mobileMenuToggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="mobileMenu" class="lg:hidden inline-flex items-center justify-center w-8 h-8 rounded-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface hover:bg-light-surface-container/50 dark:hover:bg-dark-surface-container/50 transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[18px]">menu</span>
+        </button>
+      </div>
     </div>
 
-    <!-- Desktop Nav -->
-    <nav class="primary-nav" aria-label="Primary">
-      <a href="index.html">Home</a>
-      <a href="about.html">About</a>
-      <a href="services.html" aria-current="page">Services</a>
-      <a href="work.html">Work</a>
-      <a href="contact.html">Contact</a>
-    </nav>
-
-    <div class="header-actions">
-      <button type="button" class="icon-btn" id="themeToggle" aria-label="Toggle dark mode">
-        <span class="material-symbols-outlined" data-theme-icon aria-hidden="true">dark_mode</span>
-      </button>
-      <a href="contact.html" class="btn btn-primary btn-cta">Let's Talk</a>
-      <button type="button" class="icon-btn mobile-menu-btn" id="openDrawer" aria-label="Open menu" aria-expanded="false" aria-controls="mobileDrawer">
-        <span class="material-symbols-outlined" aria-hidden="true">menu</span>
-      </button>
+    <!-- Mobile Drawer -->
+    <div id="mobileMenu" class="hidden lg:hidden absolute top-14 left-0 right-0 glass-header border-t border-white/20 dark:border-white/10 px-margin py-space-md shadow-xl">
+      <nav aria-label="Mobile" class="flex flex-col">
+        <a href="index.html" class="py-3 font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant border-b border-light-outline-variant/20 dark:border-dark-outline-variant/20">Home</a>
+        <a href="about.html" class="py-3 font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant border-b border-light-outline-variant/20 dark:border-dark-outline-variant/20">About</a>
+        <a href="services.html" class="py-3 font-body text-body-md font-medium text-light-primary dark:text-dark-primary border-b border-light-outline-variant/20 dark:border-dark-outline-variant/20">Services</a>
+        <a href="work.html" class="py-3 font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant border-b border-light-outline-variant/20 dark:border-dark-outline-variant/20">Work</a>
+        <a href="process.html" class="py-3 font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant border-b border-light-outline-variant/20 dark:border-dark-outline-variant/20">Process</a>
+        <a href="contact.html" class="py-3 font-body text-body-md font-medium text-light-secondary dark:text-dark-secondary">Contact</a>
+      </nav>
     </div>
-  </div>
-</header>
+  </header>
 
-<div class="drawer-overlay" id="drawerOverlay" aria-hidden="true"></div>
-<aside class="drawer" id="mobileDrawer" role="dialog" aria-modal="true" aria-label="Site menu" inert>
-  <div class="drawer__head">
-    <span class="brand">FALALU.</span>
-    <button type="button" class="icon-btn" id="closeDrawer" aria-label="Close menu">
-      <span class="material-symbols-outlined" aria-hidden="true">close</span>
-    </button>
-  </div>
-  <nav class="drawer__nav" aria-label="Mobile">
-    <a href="index.html">Home</a>
-    <a href="about.html">About</a>
-    <a href="services.html" aria-current="page">Services</a>
-    <a href="work.html">Work</a>
-    <a href="contact.html">Contact</a>
-  </nav>
-  <div class="drawer__footer">
-    <a href="contact.html" class="btn btn-primary">Start a Project</a>
-  </div>
-</aside>
+  <main id="main" class="w-full relative z-10">
 
-<main id="main" style="padding-top:4rem;">
-
-  <!-- SERVICES HERO -->
-  <section class="section services-hero hairline-b">
-    <div class="shell">
-      <div class="services-intro reveal">
-        <div class="eyebrow">Capabilities</div>
-        <h1 class="display-hero">Engineered Services</h1>
-        <p class="body-lg">
-          I partner with businesses and individuals to design and develop premium digital experiences. Every project is built from the ground up with a focus on performance, responsive design, and meticulous attention to detail.
+    <!-- PAGE HEADER -->
+    <section class="w-full pt-16 pb-12 md:pt-24 md:pb-16">
+      <div class="max-w-6xl mx-auto px-margin md:px-margin-desktop flex flex-col md:flex-row md:items-end justify-between gap-8">
+        <div class="flex flex-col gap-4 max-w-[24ch]">
+          <p class="font-code text-label-caps uppercase text-light-outline dark:text-dark-outline animate-fade-up">Services</p>
+          <h1 class="font-display text-display-hero-mobile md:text-display-hero text-light-primary dark:text-dark-primary animate-fade-up delay-100">
+            Engineered <span class="italic">solutions.</span>
+          </h1>
+        </div>
+        <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant max-w-sm text-pretty animate-fade-up delay-200 pb-2">
+          Modular, performance-driven web development tailored for brand distinction, client retention, and technical authority.
         </p>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- CORE SERVICES -->
-  <section class="section hairline-b">
-    <div class="shell">
-      
-      <div class="service-list">
-        
-        <!-- Service 1 -->
-        <div class="service-item reveal">
-          <div class="service-item__meta">
-            <span class="service-item__index">/ 01</span>
-            <h2 class="service-item__title">Business Websites</h2>
-            <p class="service-item__desc">
-              Professional websites that establish credibility, showcase your services, and help your business connect with high-intent customers. Designed to serve as the digital anchor of your brand.
-            </p>
-          </div>
-          <div class="service-item__features">
-            <div class="service-feature">
-              <span class="material-symbols-outlined">check_circle</span>
-              <p>High-performance, responsive layouts</p>
-            </div>
-            <div class="service-feature">
-              <span class="material-symbols-outlined">check_circle</span>
-              <p>Bespoke brand narrative and typography</p>
-            </div>
-            <div class="service-feature">
-              <span class="material-symbols-outlined">check_circle</span>
-              <p>SEO-ready architecture and metadata</p>
-            </div>
-            <div class="service-feature">
-              <span class="material-symbols-outlined">check_circle</span>
-              <p>Elegant interactions and micro-animations</p>
-            </div>
-          </div>
-        </div>
+    <div class="w-full h-px bg-light-outline-variant/30 dark:bg-dark-outline-variant/30 max-w-6xl mx-auto mb-12 md:mb-16"></div>
 
-        <!-- Service 2 -->
-        <div class="service-item reveal">
-          <div class="service-item__meta">
-            <span class="service-item__index">/ 02</span>
-            <h2 class="service-item__title">Landing Pages</h2>
-            <p class="service-item__desc">
-              Conversion-focused digital experiences designed for marketing campaigns, product launches, or specific business goals. Built to capture user attention and drive decisive action.
-            </p>
-          </div>
-          <div class="service-item__features">
-            <div class="service-feature">
-              <span class="material-symbols-outlined">check_circle</span>
-              <p>Sharp, persuasive copy layout</p>
-            </div>
-            <div class="service-feature">
-              <span class="material-symbols-outlined">check_circle</span>
-              <p>Fast load times for reduced bounce rates</p>
-            </div>
-            <div class="service-feature">
-              <span class="material-symbols-outlined">check_circle</span>
-              <p>Clear calls-to-action (CTAs) and form integrations</p>
-            </div>
-            <div class="service-feature">
-              <span class="material-symbols-outlined">check_circle</span>
-              <p>A/B testing ready structures</p>
-            </div>
-          </div>
-        </div>
+    <!-- SERVICES LIST -->
+    <section class="w-full pb-16 md:pb-24">
+      <div class="max-w-6xl mx-auto px-margin md:px-margin-desktop flex flex-col gap-16 md:gap-24">
 
-        <!-- Service 3 -->
-        <div class="service-item reveal">
-          <div class="service-item__meta">
-            <span class="service-item__index">/ 03</span>
-            <h2 class="service-item__title">Web Applications</h2>
-            <p class="service-item__desc">
-              Functional web products built around real business needs. From customer dashboards to interactive platforms, I build robust interfaces that handle state and integrate with modern APIs.
+        <!-- Service 1: Business Websites -->
+        <article class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center reveal">
+          <div class="lg:col-span-5 flex flex-col gap-6">
+            <div class="inline-flex items-center justify-center w-12 h-12 rounded-lg bg-light-secondary/10 dark:bg-dark-secondary/10 text-light-secondary dark:text-dark-secondary mb-2">
+              <span class="material-symbols-outlined text-[24px]">domain</span>
+            </div>
+            <h2 class="font-display text-headline-lg-mobile md:text-headline-lg text-light-primary dark:text-dark-primary">Business websites</h2>
+            <p class="font-display text-body-lg text-light-on-surface dark:text-dark-on-surface text-pretty">
+              Professional websites that establish credibility and help businesses connect with customers through authority and distinction.
             </p>
+            <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty">
+              For high-intent businesses that need a digital storefront that actually performs. We focus on the narrative, the user journey, and the technical foundation to ensure your site isn't just a brochure—it's a sales asset.
+            </p>
+            <a href="contact.html" class="group inline-flex items-center gap-1.5 self-start font-body text-body-sm font-medium text-light-primary dark:text-dark-primary hover:text-light-secondary dark:hover:text-dark-secondary transition-colors duration-state-change mt-2">
+              <span>Start a project</span>
+              <span aria-hidden="true" class="material-symbols-outlined text-[14px] transition-transform duration-state-change group-hover:translate-x-0.5">arrow_forward</span>
+            </a>
           </div>
-          <div class="service-item__features">
-            <div class="service-feature">
-              <span class="material-symbols-outlined">check_circle</span>
-              <p>Custom UI/UX design and component systems</p>
-            </div>
-            <div class="service-feature">
-              <span class="material-symbols-outlined">check_circle</span>
-              <p>React and Next.js architecture</p>
-            </div>
-            <div class="service-feature">
-              <span class="material-symbols-outlined">check_circle</span>
-              <p>Secure API and third-party integrations (e.g., Paystack)</p>
-            </div>
-            <div class="service-feature">
-              <span class="material-symbols-outlined">check_circle</span>
-              <p>Real-time state management and user flows</p>
+          <div class="lg:col-span-7">
+            <div class="glass-card rounded-xl p-8 md:p-10">
+              <h3 class="font-code text-label-caps uppercase text-light-outline dark:text-dark-outline mb-6">Includes</h3>
+              <ul class="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-4">
+                <li class="flex items-start gap-3">
+                  <span aria-hidden="true" class="material-symbols-outlined text-[18px] text-light-secondary dark:text-dark-secondary shrink-0 mt-0.5">check_circle</span>
+                  <div>
+                    <span class="block font-headline text-headline-sm text-light-primary dark:text-dark-primary">High performance</span>
+                    <span class="block font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant mt-1">Optimized for sub-second load times and flawless Core Web Vitals.</span>
+                  </div>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span aria-hidden="true" class="material-symbols-outlined text-[18px] text-light-secondary dark:text-dark-secondary shrink-0 mt-0.5">check_circle</span>
+                  <div>
+                    <span class="block font-headline text-headline-sm text-light-primary dark:text-dark-primary">Brand narrative</span>
+                    <span class="block font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant mt-1">Custom design and copy layout that tells your story clearly.</span>
+                  </div>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span aria-hidden="true" class="material-symbols-outlined text-[18px] text-light-secondary dark:text-dark-secondary shrink-0 mt-0.5">check_circle</span>
+                  <div>
+                    <span class="block font-headline text-headline-sm text-light-primary dark:text-dark-primary">SEO &amp; conversion</span>
+                    <span class="block font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant mt-1">Semantic HTML and strategic CTAs designed to capture intent.</span>
+                  </div>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span aria-hidden="true" class="material-symbols-outlined text-[18px] text-light-secondary dark:text-dark-secondary shrink-0 mt-0.5">check_circle</span>
+                  <div>
+                    <span class="block font-headline text-headline-sm text-light-primary dark:text-dark-primary">Custom CMS</span>
+                    <span class="block font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant mt-1">Intuitive content management so you can update the site yourself.</span>
+                  </div>
+                </li>
+              </ul>
             </div>
           </div>
-        </div>
+        </article>
+
+        <!-- Service 2: Landing Pages -->
+        <article class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center reveal">
+          <div class="lg:col-span-5 flex flex-col gap-6 order-2 lg:order-1">
+            <div class="inline-flex items-center justify-center w-12 h-12 rounded-lg bg-light-secondary/10 dark:bg-dark-secondary/10 text-light-secondary dark:text-dark-secondary mb-2">
+              <span class="material-symbols-outlined text-[24px]">ad_units</span>
+            </div>
+            <h2 class="font-display text-headline-lg-mobile md:text-headline-lg text-light-primary dark:text-dark-primary">Landing pages</h2>
+            <p class="font-display text-body-lg text-light-on-surface dark:text-dark-on-surface text-pretty">
+              Conversion-focused landing pages designed to communicate value clearly, capture user desire, and encourage decisive action.
+            </p>
+            <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty">
+              Often the first point of contact for a campaign. Designed to isolate a specific message, strip away distractions, and guide the user to a single goal.
+            </p>
+            <a href="contact.html" class="group inline-flex items-center gap-1.5 self-start font-body text-body-sm font-medium text-light-primary dark:text-dark-primary hover:text-light-secondary dark:hover:text-dark-secondary transition-colors duration-state-change mt-2">
+              <span>Start a project</span>
+              <span aria-hidden="true" class="material-symbols-outlined text-[14px] transition-transform duration-state-change group-hover:translate-x-0.5">arrow_forward</span>
+            </a>
+          </div>
+          <div class="lg:col-span-7 order-1 lg:order-2">
+            <div class="glass-card rounded-xl p-8 md:p-10">
+              <h3 class="font-code text-label-caps uppercase text-light-outline dark:text-dark-outline mb-6">Includes</h3>
+              <ul class="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-4">
+                <li class="flex items-start gap-3">
+                  <span aria-hidden="true" class="material-symbols-outlined text-[18px] text-light-secondary dark:text-dark-secondary shrink-0 mt-0.5">check_circle</span>
+                  <div>
+                    <span class="block font-headline text-headline-sm text-light-primary dark:text-dark-primary">Fast iteration</span>
+                    <span class="block font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant mt-1">Rapid turnaround so you can test campaigns quickly.</span>
+                  </div>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span aria-hidden="true" class="material-symbols-outlined text-[18px] text-light-secondary dark:text-dark-secondary shrink-0 mt-0.5">check_circle</span>
+                  <div>
+                    <span class="block font-headline text-headline-sm text-light-primary dark:text-dark-primary">Micro-interactions</span>
+                    <span class="block font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant mt-1">Subtle animations that guide the eye and feel premium.</span>
+                  </div>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span aria-hidden="true" class="material-symbols-outlined text-[18px] text-light-secondary dark:text-dark-secondary shrink-0 mt-0.5">check_circle</span>
+                  <div>
+                    <span class="block font-headline text-headline-sm text-light-primary dark:text-dark-primary">A/B optimized</span>
+                    <span class="block font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant mt-1">Structured for split testing to maximize conversion rates.</span>
+                  </div>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span aria-hidden="true" class="material-symbols-outlined text-[18px] text-light-secondary dark:text-dark-secondary shrink-0 mt-0.5">check_circle</span>
+                  <div>
+                    <span class="block font-headline text-headline-sm text-light-primary dark:text-dark-primary">Form integration</span>
+                    <span class="block font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant mt-1">Seamless connection to your CRM or email marketing tool.</span>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <!-- Service 3: Web Applications -->
+        <article class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center reveal">
+          <div class="lg:col-span-5 flex flex-col gap-6">
+            <div class="inline-flex items-center justify-center w-12 h-12 rounded-lg bg-light-secondary/10 dark:bg-dark-secondary/10 text-light-secondary dark:text-dark-secondary mb-2">
+              <span class="material-symbols-outlined text-[24px]">terminal</span>
+            </div>
+            <h2 class="font-display text-headline-lg-mobile md:text-headline-lg text-light-primary dark:text-dark-primary">Web applications</h2>
+            <p class="font-display text-body-lg text-light-on-surface dark:text-dark-on-surface text-pretty">
+              Functional, robust web experiences designed around real business needs, responsive state management, and real-time backend synchronization.
+            </p>
+            <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty">
+              When a website isn't enough. We build custom dashboards, portals, and SaaS products using modern frameworks, focusing on clean architecture and seamless user experience.
+            </p>
+            <a href="contact.html" class="group inline-flex items-center gap-1.5 self-start font-body text-body-sm font-medium text-light-primary dark:text-dark-primary hover:text-light-secondary dark:hover:text-dark-secondary transition-colors duration-state-change mt-2">
+              <span>Start a project</span>
+              <span aria-hidden="true" class="material-symbols-outlined text-[14px] transition-transform duration-state-change group-hover:translate-x-0.5">arrow_forward</span>
+            </a>
+          </div>
+          <div class="lg:col-span-7">
+            <div class="glass-card rounded-xl p-8 md:p-10">
+              <h3 class="font-code text-label-caps uppercase text-light-outline dark:text-dark-outline mb-6">Includes</h3>
+              <ul class="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-4">
+                <li class="flex items-start gap-3">
+                  <span aria-hidden="true" class="material-symbols-outlined text-[18px] text-light-secondary dark:text-dark-secondary shrink-0 mt-0.5">check_circle</span>
+                  <div>
+                    <span class="block font-headline text-headline-sm text-light-primary dark:text-dark-primary">Next.js architecture</span>
+                    <span class="block font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant mt-1">Scalable, React-based framework for high-performance apps.</span>
+                  </div>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span aria-hidden="true" class="material-symbols-outlined text-[18px] text-light-secondary dark:text-dark-secondary shrink-0 mt-0.5">check_circle</span>
+                  <div>
+                    <span class="block font-headline text-headline-sm text-light-primary dark:text-dark-primary">Supabase &amp; cloud</span>
+                    <span class="block font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant mt-1">Secure, real-time database and authentication infrastructure.</span>
+                  </div>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span aria-hidden="true" class="material-symbols-outlined text-[18px] text-light-secondary dark:text-dark-secondary shrink-0 mt-0.5">check_circle</span>
+                  <div>
+                    <span class="block font-headline text-headline-sm text-light-primary dark:text-dark-primary">Reactive state</span>
+                    <span class="block font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant mt-1">Smooth, instant UI updates without page reloads.</span>
+                  </div>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span aria-hidden="true" class="material-symbols-outlined text-[18px] text-light-secondary dark:text-dark-secondary shrink-0 mt-0.5">check_circle</span>
+                  <div>
+                    <span class="block font-headline text-headline-sm text-light-primary dark:text-dark-primary">API integrations</span>
+                    <span class="block font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant mt-1">Connecting your app to third-party services and tools.</span>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </article>
 
       </div>
+    </section>
 
-    </div>
-  </section>
-
-  <!-- PROCESS SECTION -->
-  <section class="section hairline-b">
-    <div class="shell">
-      <div class="reveal" style="max-width: 40rem;">
-        <div class="eyebrow">The Process</div>
-        <h2 class="headline-lg" style="color: rgb(var(--primary)); margin: 0 0 1rem 0;">How we build together</h2>
-        <p class="body-md" style="color: rgb(var(--on-surface-variant));">A transparent, structured workflow ensuring your project is delivered on time and exceeds expectations.</p>
-      </div>
-
-      <div class="process-grid reveal-stagger">
-        <div class="process-card reveal">
-          <span class="process-card__num">PHASE 01</span>
-          <h3>Discovery</h3>
-          <p>Understanding your business, target audience, and project goals to define a clear scope.</p>
-        </div>
-        <div class="process-card reveal">
-          <span class="process-card__num">PHASE 02</span>
-          <h3>Design</h3>
-          <p>Crafting the user interface, establishing typographic hierarchy, and finalizing the visual direction.</p>
-        </div>
-        <div class="process-card reveal">
-          <span class="process-card__num">PHASE 03</span>
-          <h3>Development</h3>
-          <p>Writing clean, semantic code. Building out the responsive layouts and interactive components.</p>
-        </div>
-        <div class="process-card reveal">
-          <span class="process-card__num">PHASE 04</span>
-          <h3>Launch</h3>
-          <p>Testing across devices, optimizing performance, and deploying your site to production.</p>
+    <!-- CONTACT CTA -->
+    <section class="w-full py-16 md:py-24 reveal">
+      <div class="max-w-6xl mx-auto px-margin md:px-margin-desktop">
+        <div class="liquid-glass rounded-2xl p-8 md:p-12 relative overflow-hidden">
+          <div class="absolute top-0 right-0 w-64 h-64 bg-light-secondary/10 dark:bg-dark-secondary/10 blur-[80px] rounded-full translate-x-1/2 -translate-y-1/2 pointer-events-none"></div>
+          
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center relative z-10">
+            <div class="lg:col-span-8 flex flex-col gap-4">
+              <p class="font-code text-label-caps uppercase text-light-on-surface-variant dark:text-dark-on-surface-variant">Contact</p>
+              <h2 class="font-display text-headline-lg-mobile md:text-headline-lg text-light-primary dark:text-dark-primary text-balance max-w-[24ch]">
+                Have a project in mind?
+              </h2>
+              <p class="font-display text-body-lg text-light-on-surface-variant dark:text-dark-on-surface-variant max-w-[52ch] text-pretty">
+                I’m taking on new work. Tell me what you’re building and we’ll figure out the right shape for it.
+              </p>
+            </div>
+            <div class="lg:col-span-4 flex lg:justify-end">
+              <a href="contact.html" class="group inline-flex items-center justify-center gap-2 h-11 px-6 bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary rounded-md font-body text-body-sm font-medium transition-all duration-state-change hover:opacity-90 hover:scale-[1.02] shadow-md hover:shadow-lg">
+                <span>Start a project</span>
+                <span aria-hidden="true" class="material-symbols-outlined text-[14px] transition-transform duration-state-change group-hover:translate-x-0.5">arrow_forward</span>
+              </a>
+            </div>
+          </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
+  </main>
 
-  <!-- CTA SECTION -->
-  <section class="cta-section">
-    <div class="shell">
-      <div class="cta-inner reveal">
-        <div>
-          <div class="eyebrow">Ready to start?</div>
-          <h2 class="headline-lg">Let's build something exceptional.</h2>
-          <p class="body-md">Whether you need a brand new website or a complete rebuild, I'm ready to help you launch.</p>
-        </div>
-        <div>
-          <a href="contact.html" class="btn btn-primary btn-lg">
-            <span>Start a Project</span>
-            <span class="material-symbols-outlined" data-icon="arrow" aria-hidden="true">arrow_forward</span>
+  <!-- FOOTER -->
+  <footer class="w-full border-t border-light-outline-variant/30 dark:border-dark-outline-variant/30 relative z-10">
+    <div class="max-w-6xl mx-auto px-margin md:px-margin-desktop py-12">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-12">
+
+        <div class="md:col-span-6 flex flex-col gap-4">
+          <a href="index.html" class="flex items-center gap-2 self-start group">
+            <img src="https://res.cloudinary.com/dvpt87rho/image/upload/v1795853184/Screenshot_20261128_090514_Samsung_Notes_kdd3ei.jpg" alt="FALALU Logo" class="h-5 md:h-6 w-auto object-contain blend-logo opacity-80 group-hover:opacity-100 transition-opacity">
           </a>
+          <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant max-w-sm leading-relaxed text-pretty mt-2">
+            Independent website designer and developer building considered digital experiences for businesses and startups.
+          </p>
+        </div>
+
+        <div class="md:col-span-3 flex flex-col gap-3">
+          <p class="font-code text-label-caps uppercase text-light-outline dark:text-dark-outline">Pages</p>
+          <nav aria-label="Footer" class="flex flex-col gap-2.5">
+            <a href="index.html" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change">Home</a>
+            <a href="about.html" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change">About</a>
+            <a href="services.html" class="font-body text-body-sm text-light-on-surface dark:text-dark-on-surface transition-colors duration-state-change">Services</a>
+            <a href="work.html" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change">Work</a>
+            <a href="process.html" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change">Process</a>
+            <a href="contact.html" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change">Contact</a>
+          </nav>
+        </div>
+
+        <div class="md:col-span-3 flex flex-col gap-5">
+          <p class="font-code text-[11px] uppercase tracking-wider text-light-outline dark:text-dark-outline font-medium">Get in touch</p>
+          <a href="contact.html" class="group inline-flex items-center gap-1.5 font-body text-[15px] font-medium text-light-primary dark:text-dark-primary hover:text-light-secondary dark:hover:text-dark-secondary transition-colors duration-state-change self-start">
+            <span>Start a conversation</span>
+            <span aria-hidden="true" class="material-symbols-outlined text-[16px] transition-transform duration-state-change group-hover:translate-x-1">arrow_forward</span>
+          </a>
+          <div class="flex items-center gap-2 text-light-outline dark:text-dark-outline mt-1">
+            <span class="material-symbols-outlined text-[14px]" aria-hidden="true">public</span>
+            <p class="font-code text-[11px] uppercase tracking-wider">Working worldwide from Nigeria</p>
+          </div>
         </div>
       </div>
-    </div>
-  </section>
 
-</main>
-
-<footer class="site-footer">
-  <div class="shell footer-inner">
-    <div class="footer-grid">
-      <div class="footer-brand">
-        <div>
-          <div class="brand">FALALU.</div>
-          <p class="body-sm">Independent Website Designer &amp; Developer specializing in high-craft digital experiences, bespoke web architectures and precision interfaces.</p>
-        </div>
-      </div>
-
-      <div class="footer-col">
-        <h4>Navigation</h4>
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="about.html">About</a></li>
-          <li><a href="services.html">Services</a></li>
-          <li><a href="work.html">Work</a></li>
-          <li><a href="contact.html">Contact</a></li>
-        </ul>
-      </div>
-
-      <div class="footer-col">
-        <h4>Direct Channels</h4>
-        <ul>
-          <li><a href="mailto:falaluladan736@gmail.com">Email<span class="material-symbols-outlined" aria-hidden="true">arrow_outward</span></a></li>
-          <li><a href="tel:+2348065883643">Phone<span class="material-symbols-outlined" aria-hidden="true">arrow_outward</span></a></li>
-          <li><a href="https://wa.me/2349042739982" target="_blank" rel="noopener noreferrer">WhatsApp<span class="material-symbols-outlined" aria-hidden="true">arrow_outward</span></a></li>
-          <li><a href="https://tiktok.com/@ladan_falalu" target="_blank" rel="noopener noreferrer">TikTok<span class="material-symbols-outlined" aria-hidden="true">arrow_outward</span></a></li>
-        </ul>
+      <div class="mt-12 pt-6 border-t border-light-outline-variant/30 dark:border-dark-outline-variant/30 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+        <span class="font-code text-code-inline text-light-outline dark:text-dark-outline">© <span id="copyright-year">2025</span> Falalu Ladan</span>
+        <span class="font-code text-code-inline text-light-outline dark:text-dark-outline">Designed &amp; built independently</span>
       </div>
     </div>
+  </footer>
 
-    <div class="footer-bottom">
-      <span>&copy; <span id="copyrightYear">2024</span> Falalu Ladan. Designed &amp; engineered with architectural restraint.</span>
-      <button type="button" class="back-to-top" id="backToTop">
-        <span>Back to top</span>
-        <span class="material-symbols-outlined" aria-hidden="true">arrow_upward</span>
-      </button>
-    </div>
-  </div>
-</footer>
+  <script>
+    (function () {
+      var root = document.documentElement;
 
-<script>
-(function () {
-  'use strict';
+      var toggles = document.querySelectorAll("[data-theme-toggle]");
+      for (var i = 0; i < toggles.length; i++) {
+        toggles[i].addEventListener("click", function () {
+          var isDark = root.classList.toggle("dark");
+          try { localStorage.setItem("theme", isDark ? "dark" : "light"); } catch (e) {}
+        });
+      }
 
-  /* ============ THEME ============ */
-  function getStoredTheme() { try { return localStorage.getItem('falalu-theme'); } catch (_) { return null; } }
-  function setStoredTheme(t) { try { localStorage.setItem('falalu-theme', t); } catch (_) {} }
-  function applyTheme(isDark) {
-    document.documentElement.classList.toggle('dark', isDark);
-    var icon = document.querySelector('[data-theme-icon]');
-    if (icon) icon.textContent = isDark ? 'light_mode' : 'dark_mode';
-    var meta = document.querySelector('meta[name="theme-color"]:not([media])');
-    if (!meta) { meta = document.createElement('meta'); meta.name = 'theme-color'; document.head.appendChild(meta); }
-    meta.content = isDark ? '#09090b' : '#fbfaf7';
-  }
-  var themeToggle = document.getElementById('themeToggle');
-  if (themeToggle) {
-    applyTheme(document.documentElement.classList.contains('dark'));
-    themeToggle.addEventListener('click', function () {
-      var isDark = !document.documentElement.classList.contains('dark');
-      applyTheme(isDark);
-      setStoredTheme(isDark ? 'dark' : 'light');
-    });
-    window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', function (e) {
-      if (!getStoredTheme()) applyTheme(e.matches);
-    });
-  }
+      var mToggle = document.getElementById("mobileMenuToggle");
+      var mMenu = document.getElementById("mobileMenu");
+      if (mToggle && mMenu) {
+        mToggle.addEventListener("click", function () {
+          var nowHidden = mMenu.classList.toggle("hidden");
+          mToggle.setAttribute("aria-expanded", String(!nowHidden));
+        });
+        var links = mMenu.querySelectorAll("a");
+        for (var j = 0; j < links.length; j++) {
+          links[j].addEventListener("click", function () {
+            mMenu.classList.add("hidden");
+            mToggle.setAttribute("aria-expanded", "false");
+          });
+        }
+      }
 
-  /* ============ DRAWER ============ */
-  var drawer = document.getElementById('mobileDrawer');
-  var overlay = document.getElementById('drawerOverlay');
-  var openBtn = document.getElementById('openDrawer');
-  var closeBtn = document.getElementById('closeDrawer');
-  function openDrawer() {
-    if (!drawer || !overlay || !openBtn) return;
-    drawer.classList.add('is-open'); overlay.classList.add('is-open');
-    drawer.removeAttribute('inert'); openBtn.setAttribute('aria-expanded', 'true');
-    document.body.style.overflow = 'hidden'; if (closeBtn) closeBtn.focus();
-    document.addEventListener('keydown', onKey);
-  }
-  function closeDrawer() {
-    if (!drawer || !overlay || !openBtn) return;
-    drawer.classList.remove('is-open'); overlay.classList.remove('is-open');
-    drawer.setAttribute('inert', ''); openBtn.setAttribute('aria-expanded', 'false');
-    document.body.style.overflow = ''; openBtn.focus();
-    document.removeEventListener('keydown', onKey);
-  }
-  function onKey(e) { if (e.key === 'Escape') closeDrawer(); }
-  if (openBtn) openBtn.addEventListener('click', openDrawer);
-  if (closeBtn) closeBtn.addEventListener('click', closeDrawer);
-  if (overlay) overlay.addEventListener('click', closeDrawer);
-  if (drawer) drawer.querySelectorAll('a[href]').forEach(function (a) { a.addEventListener('click', closeDrawer); });
+      var y = document.getElementById("copyright-year");
+      if (y) y.textContent = String(new Date().getFullYear());
 
-  /* ============ REVEAL ============ */
-  if ('IntersectionObserver' in window) {
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        if (entry.isIntersecting) { entry.target.classList.add('is-revealed'); io.unobserve(entry.target); }
-      });
-    }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
-    document.querySelectorAll('.reveal').forEach(function (el) { io.observe(el); });
-  } else {
-    document.querySelectorAll('.reveal').forEach(function (el) { el.classList.add('is-revealed'); });
-  }
+      var revealElements = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        var revealObserver = new IntersectionObserver(function(entries, observer) {
+          entries.forEach(function(entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { root: null, rootMargin: '0px 0px -50px 0px', threshold: 0.1 });
 
-  /* ============ YEAR ============ */
-  var yearEl = document.getElementById('copyrightYear');
-  if (yearEl) yearEl.textContent = String(new Date().getFullYear());
-
-  /* ============ BACK TO TOP ============ */
-  var btt = document.getElementById('backToTop');
-  if (btt) btt.addEventListener('click', function () {
-    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
-  });
-
-})();
-</script>
-</body>
-</html>
+        revealElements.forEach(function(el) {
+          revealObserver.observe(el);
+        });
+      } else {
+        revealElements.forEach(function(el) { el.classList.add('is-visible'); });
+      }
+    })();
+  </script>
+</body></html>
